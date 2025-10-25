@@ -1,0 +1,21 @@
+body {
+    background-color: #f0f0f0; /* Um cinza bem claro */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #007BFF; /* Uma linha azul embaixo do H1 */
+    padding-bottom: 5px;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
